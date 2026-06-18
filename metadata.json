@@ -1,0 +1,6 @@
+{
+  "name": "Event Planner",
+  "description": "A comprehensive, high-end platform for planning, tracking, and executing conferences, parties, weddings, and other social gatherings, featuring calendar views, guest rsvps, budgets, task timelines, and an AI event assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
